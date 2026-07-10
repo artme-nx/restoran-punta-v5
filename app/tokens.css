@@ -1,0 +1,73 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-foam-50: #FBF9F3;
+  --primitive-color-foam-100: #F3EEDF;
+  --primitive-color-foam-200: #E6DEC7;
+  --primitive-color-marine-700: #1D5A73;
+  --primitive-color-marine-800: #123B4F;
+  --primitive-color-marine-900: #0C2838;
+  --primitive-color-marine-950: #081C29;
+  --primitive-color-azure-300: #79C1D6;
+  --primitive-color-azure-500: #1690B0;
+  --primitive-color-azure-600: #0E6E8C;
+  --primitive-color-terracotta-500: #C1622D;
+  --primitive-color-terracotta-700: #8A431E;
+  --primitive-font-display: var(--font-newsreader), 'Newsreader', Georgia, serif;
+  --primitive-font-sans: var(--font-inter), system-ui, sans-serif;
+  --primitive-font-mono: var(--font-plexmono), 'IBM Plex Mono', monospace;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-reveal: 1.1s;
+  --primitive-motion-duration-cine: 1.8s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.26em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #FBF9F3;
+  --foreground: #081C29;
+  --card: #F3EEDF;
+  --card-foreground: #081C29;
+  --muted: #F3EEDF;
+  --muted-foreground: #1D5A73;
+  --accent: #E6DEC7;
+  --accent-foreground: #081C29;
+  --border: #E6DEC7;
+  --ring: #1690B0;
+  --radius: 0.85rem;
+  --azure: #1690B0;
+  --azure-dim: #0E6E8C;
+  --terracotta: #C1622D;
+  --terracotta-dim: #8A431E;
+  --marine: #0C2838;
+  --surface-line: #E6DEC7;
+  --type-display: var(--font-newsreader), 'Newsreader', Georgia, serif;
+  --type-body: var(--font-inter), system-ui, sans-serif;
+  --type-mono: var(--font-plexmono), 'IBM Plex Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-micro: 180ms;
+  --duration-base: 320ms;
+  --duration-reveal: 1.1s;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.26em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --hero-title-size: clamp(2.8rem, 7.2vw, 6rem);
+  --hero-title-leading: 1.03;
+  --hero-glow: radial-gradient(ellipse 70% 50% at 50% 100%, rgba(22, 144, 176, 0.16), rgba(12, 40, 56, 0.05) 45%, transparent 72%);
+  --hero-vignette: linear-gradient(to top, rgba(8, 28, 41, 0.92) 0%, rgba(8, 28, 41, 0.18) 46%, rgba(8, 28, 41, 0.42) 100%);
+  --button-primary-bg: #C1622D;
+  --button-primary-fg: #FBF9F3;
+  --button-primary-hover-bg: #8A431E;
+  --button-ghost-border: rgba(8, 28, 41, 0.22);
+  --button-ghost-hover-border: #1690B0;
+}
